@@ -1,46 +1,40 @@
-# igniteui-mcp
+# Ignite UI MCP
 
-This project was generated with [Ignite UI CLI](https://github.com/IgniteUI/igniteui-cli) version 15.0.0-rc.2.
+This project is a presentation-style Angular site about **Ignite UI MCP** itself: what it is, how it works, and why it is useful in real development workflows.
 
-## Development server
+It started as a fresh project created with **`igniteui-cli` `15.0.0-rc.2`** using `ig new`. From there, it became an experiment in AI-assisted app building: I opened the generated Angular app and prompted it into a polished presentation site using **GitHub Copilot Chat**, **Run MCP**, **`igniteui-cli` MCP**, and **`igniteui-theming` MCP**.
 
-Run `ig start` to build the application, start a web server and open the application in the default browser. Then navigate to `http://localhost:4200/`. Default serving port can be configured in `ignite-ui-cli.json` via `defaultPort` property.
+The result is both the subject and the proof of concept: a site that explains Ignite UI MCP, built through the same connected workflow it describes.
+
+## What This Project Shows
+
+- A presentation-driven single-page experience built with Angular and Ignite UI for Angular
+- A practical example of using MCP-enabled tools to move from scaffold to structured UI
+- How CLI-driven generation and theming refinement can work together in one flow
+- A real project outcome, not just a demo snippet
+
+## Stack
+
+- Angular
+- Ignite UI for Angular
+- Ignite UI CLI `15.0.0-rc.2`
+- GitHub Copilot Chat with MCP-powered tooling
+
+## Run Locally
+
+```bash
+npm install
+npm start
+```
+
+The app runs locally at `http://localhost:4200/`.
 
 ## Build
 
-Run `ig build` to build the application into an output directory.
+```bash
+npm run build
+```
 
-## Step by step mode
+## Why This Repo Exists
 
-If you want to get a guided experience through the available options, you can initialize the step by step mode that will help you to create and setup your new application, as well as update project previously created with the Ignite UI CLI. To start the guide, simply run the `ig` command.
-
-## List templates
-
-The `ig list` lists all available templates. When you run the command within a project folder it will list all available templates, even if you have provided different ones.
-
-## Adding components
-
-Add a new component or template to the project passing component ID and choosing a name.
-
-`ig add <component/template> <component_name>`
-
-The ID matches either a component ("grid", "combo", etc) or a predefined template. Predefined templates can provide either multiple components or fulfilling a specific use case like "form-validation", "master-detail" and so on.
-
-## Running unit tests
-
-Run `ig test` to execute the unit tests via [Karma](https://karma-runner.github.io). Runs all `.spec.ts` files under `./src` folder.
-
-## Running end-to-end tests
-
-Run `ig test --e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Help
-
-`ig help` lists the available commands and provides a brief description of what they do.
-
-### Further help
-
-To get more help on the IgniteUI CLI go check out the [IgniteUI CLI Wiki](https://github.com/IgniteUI/igniteui-cli/wiki).
-
-## Angular CLI compatibility
-You can run all of the supported Angular CLI commands. More details at [Angular CLI](https://github.com/angular/angular-cli).
+This repo captures a simple but meaningful idea: AI becomes much more useful when it can work through real project tools, structure, and theming workflows instead of only generating isolated code. Here, the goal was to turn a newly created Angular app into a clear, visually polished presentation for Ignite UI MCP, and that is exactly what this project represents.
