@@ -1,4 +1,4 @@
-# presentation
+# igniteui-mcp
 
 This project was generated with [Ignite UI CLI](https://github.com/IgniteUI/igniteui-cli) version 15.0.0-rc.2.
 

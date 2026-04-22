@@ -1,25 +1,557 @@
-<div class="content">
-  <h1 class="content__header content__subject">Welcome to Ignite UI for Angular!</h1>
-  <h4 class="content__subject">50+ Material-based UI Components</h4>
-  <img src="../../assets/indigo-design.svg" class="content__image">
-  <p class="ig-typography__subtitle-1">Discover more at</p>
-  <p>
-    <a href="https://www.infragistics.com/products/ignite-ui-angular" target="_blank" class="content__link ig-typography__body-2">
-      www.infragistics.com/products/ignite-ui-angular
-    </a>
-  </p>
-  <p>
-    <a href="https://www.infragistics.com/products/indigo-design" target="_blank" class="content__link ig-typography__body-2">
-      www.infragistics.com/products/indigo-design
-    </a>
-  </p>
-  <p class="ig-typography__subtitle-1">We are also on GitHub</p>
-  <p class="content__container--wide">
-    <a href="https://github.com/IgniteUI/igniteui-angular" target="_blank" class="content__link--github ig-typography__body-2">
-      <span class="content__link-image"></span>Ignite UI for Angular
-    </a>
-    <a href="https://github.com/IgniteUI/igniteui-cli" target="_blank" class="content__link--github ig-typography__body-2">
-      <span class="content__link-image"></span>Ignite UI CLI
-    </a>
-  </p>
-</div>
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION 1 — HERO
+     ═══════════════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero__grid-bg" aria-hidden="true"></div>
+  <div class="hero__glow hero__glow--left" aria-hidden="true"></div>
+  <div class="hero__glow hero__glow--right" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <igx-chip class="hero__badge reveal reveal--fade">Ignite UI MCP</igx-chip>
+    <h1 class="hero__title reveal reveal--up">
+      AI&#8209;Assisted App Creation,<br/>
+      Modernization &amp; Guidance
+    </h1>
+    <p class="hero__subtitle reveal reveal--up reveal--delay-1">
+      How Ignite UI CLI MCP and Theming MCP support real development workflows
+    </p>
+    <div class="hero__divider reveal reveal--scale" aria-hidden="true"></div>
+    <igx-list class="hero__points reveal reveal--up reveal--delay-2">
+      <igx-list-item>
+        <igx-icon igxListThumbnail class="hero__bullet-icon">fiber_manual_record</igx-icon>
+        <span igxListLine>A practical AI workflow for building, improving, and refining Ignite UI applications</span>
+      </igx-list-item>
+      <igx-list-item>
+        <igx-icon igxListThumbnail class="hero__bullet-icon">fiber_manual_record</igx-icon>
+        <span igxListLine>Supports both brand-new projects and existing applications</span>
+      </igx-list-item>
+      <igx-list-item>
+        <igx-icon igxListThumbnail class="hero__bullet-icon">fiber_manual_record</igx-icon>
+        <span igxListLine>Connects project creation, component work, documentation help, and theming in one flow</span>
+      </igx-list-item>
+      <igx-list-item>
+        <igx-icon igxListThumbnail class="hero__bullet-icon">fiber_manual_record</igx-icon>
+        <span igxListLine>Designed to make AI useful in real development work — not only for isolated code generation</span>
+      </igx-list-item>
+    </igx-list>
+  </div>
+
+  <div class="hero__scroll-hint reveal reveal--fade reveal--delay-3" aria-hidden="true">
+    <span class="hero__scroll-line"></span>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION 2 — CORE IDEA
+     ═══════════════════════════════════════════════════════════════ -->
+<section class="scene scene--core">
+  <div class="scene__inner">
+    <igx-chip class="scene__label reveal reveal--fade">The Core Idea</igx-chip>
+    <h2 class="scene__title reveal reveal--up">
+      From AI chat to practical<br/>development work
+    </h2>
+    <div class="core-grid">
+      <igx-card class="core-card reveal reveal--up reveal--delay-1" type="outlined" igxRipple>
+        <igx-card-header>
+          <igx-avatar igxCardThumbnail icon="psychology" shape="rounded" size="large" class="core-card__avatar"></igx-avatar>
+          <h3 igxCardHeaderTitle class="core-card__title">Workflow-Aware Partner</h3>
+        </igx-card-header>
+        <igx-card-content>
+          <p>Ignite UI MCP turns AI from a general assistant into a <strong>workflow-aware development partner</strong></p>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="core-card reveal reveal--up reveal--delay-2" type="outlined" igxRipple>
+        <igx-card-header>
+          <igx-avatar igxCardThumbnail icon="build_circle" shape="rounded" size="large" class="core-card__avatar"></igx-avatar>
+          <h3 igxCardHeaderTitle class="core-card__title">Full Lifecycle Support</h3>
+        </igx-card-header>
+        <igx-card-content>
+          <p>It helps teams create applications, improve existing ones, replace components, and refine UI</p>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="core-card reveal reveal--up reveal--delay-3" type="outlined" igxRipple>
+        <igx-card-header>
+          <igx-avatar igxCardThumbnail icon="chat" shape="rounded" size="large" class="core-card__avatar"></igx-avatar>
+          <h3 igxCardHeaderTitle class="core-card__title">Build &amp; Guide</h3>
+        </igx-card-header>
+        <igx-card-content>
+          <p>It supports both <strong>implementation and guidance</strong> in the same conversation</p>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="core-card reveal reveal--up reveal--delay-4" type="outlined" igxRipple>
+        <igx-card-header>
+          <igx-avatar igxCardThumbnail icon="link" shape="rounded" size="large" class="core-card__avatar"></igx-avatar>
+          <h3 igxCardHeaderTitle class="core-card__title">Connected Development</h3>
+        </igx-card-header>
+        <igx-card-content>
+          <p>The result is a more connected and practical way to use AI during development</p>
+        </igx-card-content>
+      </igx-card>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION 3 — WHAT IS MCP
+     ═══════════════════════════════════════════════════════════════ -->
+<section class="scene scene--mcp">
+  <div class="scene__inner">
+    <igx-chip class="scene__label reveal reveal--fade">What is MCP?</igx-chip>
+    <h2 class="scene__title reveal reveal--up">
+      The foundation behind<br/>the workflow
+    </h2>
+    <div class="mcp-explainer reveal reveal--up reveal--delay-1">
+      <div class="mcp-explainer__diagram" aria-hidden="true">
+        <igx-card class="mcp-node mcp-node--ai" type="outlined">
+          <igx-card-content>
+            <igx-icon class="mcp-node__icon mcp-node__icon--ai">smart_toy</igx-icon>
+            <span class="mcp-node__label">AI Application</span>
+          </igx-card-content>
+        </igx-card>
+        <div class="mcp-connector">
+          <span class="mcp-connector__line"></span>
+          <igx-chip class="mcp-connector__chip">MCP</igx-chip>
+          <span class="mcp-connector__line"></span>
+        </div>
+        <igx-card class="mcp-node mcp-node--tools" type="outlined">
+          <igx-card-content>
+            <igx-icon class="mcp-node__icon mcp-node__icon--tools">extension</igx-icon>
+            <span class="mcp-node__label">External Tools &amp; Context</span>
+          </igx-card-content>
+        </igx-card>
+      </div>
+      <igx-list class="mcp-explainer__points">
+        <igx-list-item>
+          <igx-icon igxListThumbnail class="mcp-arrow-icon">arrow_forward</igx-icon>
+          <span igxListLine>MCP is an <strong>open standard</strong> for connecting AI applications to external systems</span>
+        </igx-list-item>
+        <igx-list-item>
+          <igx-icon igxListThumbnail class="mcp-arrow-icon">arrow_forward</igx-icon>
+          <span igxListLine>It allows AI to work with tools, context, and structured workflows</span>
+        </igx-list-item>
+        <igx-list-item>
+          <igx-icon igxListThumbnail class="mcp-arrow-icon">arrow_forward</igx-icon>
+          <span igxListLine>Instead of relying only on model knowledge, the assistant can use connected capabilities</span>
+        </igx-list-item>
+        <igx-list-item>
+          <igx-icon igxListThumbnail class="mcp-arrow-icon">arrow_forward</igx-icon>
+          <span igxListLine>This makes AI more useful for real tasks — building, searching, updating, and guiding</span>
+        </igx-list-item>
+        <igx-list-item>
+          <igx-icon igxListThumbnail class="mcp-arrow-icon">arrow_forward</igx-icon>
+          <span igxListLine>MCP is the foundation that makes this type of workflow possible</span>
+        </igx-list-item>
+      </igx-list>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION 4 — THE OFFERING (TWO PILLARS)
+     ═══════════════════════════════════════════════════════════════ -->
+<section class="scene scene--offering">
+  <div class="scene__inner">
+    <igx-chip class="scene__label reveal reveal--fade">The Ignite UI MCP Offering</igx-chip>
+    <h2 class="scene__title reveal reveal--up">
+      Two connected capabilities,<br/>one development workflow
+    </h2>
+    <div class="pillars">
+      <igx-card class="pillar pillar--cli reveal reveal--left" type="outlined" igxRipple>
+        <igx-card-header>
+          <igx-avatar igxCardThumbnail icon="terminal" shape="rounded" size="large" class="pillar__avatar pillar__avatar--cli"></igx-avatar>
+          <h3 igxCardHeaderTitle class="pillar__title">Ignite UI CLI MCP</h3>
+        </igx-card-header>
+        <igx-card-content>
+          <igx-list class="pillar__list">
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="pillar__bullet pillar__bullet--cli">circle</igx-icon>
+              <span igxListLine>Scaffolds projects</span>
+            </igx-list-item>
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="pillar__bullet pillar__bullet--cli">circle</igx-icon>
+              <span igxListLine>Works with existing apps</span>
+            </igx-list-item>
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="pillar__bullet pillar__bullet--cli">circle</igx-icon>
+              <span igxListLine>Adds and updates components</span>
+            </igx-list-item>
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="pillar__bullet pillar__bullet--cli">circle</igx-icon>
+              <span igxListLine>Answers documentation &amp; API questions</span>
+            </igx-list-item>
+          </igx-list>
+        </igx-card-content>
+      </igx-card>
+      <div class="pillars__bridge reveal reveal--scale" aria-hidden="true">
+        <igx-icon class="pillars__bridge-icon">sync_alt</igx-icon>
+      </div>
+      <igx-card class="pillar pillar--theme reveal reveal--right" type="outlined" igxRipple>
+        <igx-card-header>
+          <igx-avatar igxCardThumbnail icon="palette" shape="rounded" size="large" class="pillar__avatar pillar__avatar--theme"></igx-avatar>
+          <h3 igxCardHeaderTitle class="pillar__title">Ignite UI Theming MCP</h3>
+        </igx-card-header>
+        <igx-card-content>
+          <igx-list class="pillar__list">
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="pillar__bullet pillar__bullet--theme">circle</igx-icon>
+              <span igxListLine>Handles palettes, themes, tokens, and styling</span>
+            </igx-list-item>
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="pillar__bullet pillar__bullet--theme">circle</igx-icon>
+              <span igxListLine>Supports visual consistency across the application</span>
+            </igx-list-item>
+          </igx-list>
+        </igx-card-content>
+      </igx-card>
+    </div>
+    <p class="pillars__footer reveal reveal--fade reveal--delay-2">
+      Together they support a flow from <strong>app structure</strong> to <strong>polished UI</strong>
+    </p>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION 5 — CLI CAPABILITIES
+     ═══════════════════════════════════════════════════════════════ -->
+<section class="scene scene--capabilities">
+  <div class="scene__inner">
+    <igx-chip class="scene__label reveal reveal--fade">CLI MCP Capabilities</igx-chip>
+    <h2 class="scene__title reveal reveal--up">
+      The practical development side
+    </h2>
+    <div class="cap-grid">
+      <igx-card class="cap-item reveal reveal--up reveal--delay-1" type="outlined" igxRipple>
+        <igx-card-content>
+          <div class="cap-item__row">
+            <igx-avatar icon="folder_open" shape="rounded" class="cap-item__avatar"></igx-avatar>
+            <span class="cap-item__text">Create project structure for supported frameworks</span>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="cap-item reveal reveal--up reveal--delay-2" type="outlined" igxRipple>
+        <igx-card-content>
+          <div class="cap-item__row">
+            <igx-avatar icon="widgets" shape="rounded" class="cap-item__avatar"></igx-avatar>
+            <span class="cap-item__text">Add views and components — grids, combos, charts, dashboards</span>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="cap-item reveal reveal--up reveal--delay-3" type="outlined" igxRipple>
+        <igx-card-content>
+          <div class="cap-item__row">
+            <igx-avatar icon="edit_note" shape="rounded" class="cap-item__avatar"></igx-avatar>
+            <span class="cap-item__text">Modify or extend an existing project safely</span>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="cap-item reveal reveal--up reveal--delay-1" type="outlined" igxRipple>
+        <igx-card-content>
+          <div class="cap-item__row">
+            <igx-avatar icon="menu_book" shape="rounded" class="cap-item__avatar"></igx-avatar>
+            <span class="cap-item__text">Search documentation and API references during implementation</span>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="cap-item reveal reveal--up reveal--delay-2" type="outlined" igxRipple>
+        <igx-card-content>
+          <div class="cap-item__row">
+            <igx-avatar icon="auto_awesome" shape="rounded" class="cap-item__avatar"></igx-avatar>
+            <span class="cap-item__text">AI-assisted development with project-aware and product-aware workflows</span>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="cap-item reveal reveal--up reveal--delay-3" type="outlined" igxRipple>
+        <igx-card-content>
+          <div class="cap-item__row">
+            <igx-avatar icon="speed" shape="rounded" class="cap-item__avatar"></igx-avatar>
+            <span class="cap-item__text">Reduce switching between setup, coding, and documentation lookup</span>
+          </div>
+        </igx-card-content>
+      </igx-card>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION 6 — WORKFLOW (igx-stepper)
+     ═══════════════════════════════════════════════════════════════ -->
+<section class="scene scene--workflow">
+  <div class="scene__inner">
+    <igx-chip class="scene__label reveal reveal--fade">How It Works</igx-chip>
+    <h2 class="scene__title reveal reveal--up">
+      One conversation,<br/>different responsibilities
+    </h2>
+    <div class="workflow-stepper-wrap reveal reveal--up reveal--delay-1">
+      <igx-stepper [orientation]="'vertical'" [linear]="false" class="workflow-stepper">
+        @for (step of workflowSteps(); track step.title; let i = $index) {
+          <igx-step [completed]="true">
+            <div igxStepTitle>{{ step.title }}</div>
+            <div igxStepSubtitle>{{ step.subtitle }}</div>
+          </igx-step>
+        }
+      </igx-stepper>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION 7 — SCENARIOS (igx-card + igx-accordion)
+     ═══════════════════════════════════════════════════════════════ -->
+<section class="scene scene--scenarios">
+  <div class="scene__inner">
+    <igx-chip class="scene__label reveal reveal--fade">Main Scenarios</igx-chip>
+    <h2 class="scene__title reveal reveal--up">
+      Not limited to one use case
+    </h2>
+    <p class="scene__subtitle reveal reveal--fade reveal--delay-1">
+      These scenarios reflect both the documented workflow and hands-on testing work
+    </p>
+
+    <div class="scenario-cards">
+      @for (scenario of scenarios(); track scenario.num) {
+        <igx-card class="scenario-card reveal reveal--up" type="outlined" igxRipple>
+          <div class="scenario-card__num" aria-hidden="true">{{ scenario.num }}</div>
+          <igx-card-header>
+            <h3 igxCardHeaderTitle class="scenario-card__title">{{ scenario.title }}</h3>
+            <h5 igxCardHeaderSubtitle class="scenario-card__subtitle">{{ scenario.subtitle }}</h5>
+          </igx-card-header>
+          <igx-card-content>
+            <igx-list class="scenario-card__points">
+              @for (point of scenario.points; track point) {
+                <igx-list-item>
+                  <igx-icon igxListThumbnail class="scenario-bullet">circle</igx-icon>
+                  <span igxListLine>{{ point }}</span>
+                </igx-list-item>
+              }
+            </igx-list>
+            <p class="scenario-card__accent">{{ scenario.accent }}</p>
+          </igx-card-content>
+        </igx-card>
+      }
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION 8 — VALIDATION (igx-card + igx-avatar + progress)
+     ═══════════════════════════════════════════════════════════════ -->
+<section class="scene scene--validation">
+  <div class="scene__inner">
+    <igx-chip class="scene__label reveal reveal--fade">What We Validated</igx-chip>
+    <h2 class="scene__title reveal reveal--up">
+      Backed by real<br/>hands-on work
+    </h2>
+    <div class="validation-grid">
+      <igx-card class="val-item reveal reveal--up reveal--delay-1" type="outlined">
+        <igx-card-content>
+          <div class="val-item__row">
+            <igx-avatar icon="rocket_launch" shape="rounded" class="val-item__avatar val-item__avatar--cyan"></igx-avatar>
+            <p>Repeated greenfield tests — creating real applications from almost nothing</p>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="val-item reveal reveal--up reveal--delay-2" type="outlined">
+        <igx-card-content>
+          <div class="val-item__row">
+            <igx-avatar icon="swap_horiz" shape="rounded" class="val-item__avatar val-item__avatar--cyan"></igx-avatar>
+            <p>Migration tests — replacing competitor components with Ignite UI equivalents</p>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="val-item reveal reveal--up reveal--delay-3" type="outlined">
+        <igx-card-content>
+          <div class="val-item__row">
+            <igx-avatar icon="upgrade" shape="rounded" class="val-item__avatar val-item__avatar--cyan"></igx-avatar>
+            <p>Enhancement tests — adding Ignite UI safely into existing repositories</p>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="val-item reveal reveal--up reveal--delay-4" type="outlined">
+        <igx-card-content>
+          <div class="val-item__row">
+            <igx-avatar icon="image" shape="rounded" class="val-item__avatar val-item__avatar--cyan"></igx-avatar>
+            <p>Screenshot-to-application experiments and iterative quality improvements</p>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="val-item reveal reveal--up reveal--delay-1" type="outlined">
+        <igx-card-content>
+          <div class="val-item__row">
+            <igx-avatar icon="bug_report" shape="rounded" class="val-item__avatar val-item__avatar--cyan"></igx-avatar>
+            <p>Documentation topics, issue logging, review feedback, and fixes in the same cycle</p>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="val-item reveal reveal--up reveal--delay-2" type="outlined">
+        <igx-card-content>
+          <div class="val-item__row">
+            <igx-avatar icon="verified" shape="rounded" class="val-item__avatar val-item__avatar--cyan"></igx-avatar>
+            <p>Practical support — not only conceptual positioning</p>
+          </div>
+        </igx-card-content>
+      </igx-card>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION 9 — VALUE PROPOSITION (igx-card + igx-accordion)
+     ═══════════════════════════════════════════════════════════════ -->
+<section class="scene scene--value">
+  <div class="scene__inner">
+    <igx-chip class="scene__label reveal reveal--fade">Value</igx-chip>
+    <h2 class="scene__title reveal reveal--up">
+      Clear value across development,<br/>modernization &amp; delivery
+    </h2>
+    <div class="value-columns">
+      <igx-card class="value-col reveal reveal--up reveal--delay-1" type="outlined" igxRipple>
+        <igx-card-header>
+          <igx-avatar igxCardThumbnail icon="person" shape="rounded" size="large" class="value-col__avatar"></igx-avatar>
+          <h3 igxCardHeaderTitle class="value-col__title">For Developers</h3>
+        </igx-card-header>
+        <igx-card-content>
+          <igx-list class="value-col__list">
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="value-check">check</igx-icon>
+              <span igxListLine>Faster project startup</span>
+            </igx-list-item>
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="value-check">check</igx-icon>
+              <span igxListLine>Easier component adoption</span>
+            </igx-list-item>
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="value-check">check</igx-icon>
+              <span igxListLine>Documentation help during implementation</span>
+            </igx-list-item>
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="value-check">check</igx-icon>
+              <span igxListLine>Smoother movement from idea to working result</span>
+            </igx-list-item>
+          </igx-list>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="value-col reveal reveal--up reveal--delay-2" type="outlined" igxRipple>
+        <igx-card-header>
+          <igx-avatar igxCardThumbnail icon="groups" shape="rounded" size="large" class="value-col__avatar"></igx-avatar>
+          <h3 igxCardHeaderTitle class="value-col__title">For Teams</h3>
+        </igx-card-header>
+        <igx-card-content>
+          <igx-list class="value-col__list">
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="value-check">check</igx-icon>
+              <span igxListLine>Supports both new and existing applications</span>
+            </igx-list-item>
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="value-check">check</igx-icon>
+              <span igxListLine>Supports multiple frameworks and workflows</span>
+            </igx-list-item>
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="value-check">check</igx-icon>
+              <span igxListLine>Connects structure, guidance, and refinement</span>
+            </igx-list-item>
+          </igx-list>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="value-col reveal reveal--up reveal--delay-3" type="outlined" igxRipple>
+        <igx-card-header>
+          <igx-avatar igxCardThumbnail icon="business" shape="rounded" size="large" class="value-col__avatar"></igx-avatar>
+          <h3 igxCardHeaderTitle class="value-col__title">For the Business</h3>
+        </igx-card-header>
+        <igx-card-content>
+          <igx-list class="value-col__list">
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="value-check">check</igx-icon>
+              <span igxListLine>Faster delivery</span>
+            </igx-list-item>
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="value-check">check</igx-icon>
+              <span igxListLine>Easier modernization</span>
+            </igx-list-item>
+            <igx-list-item>
+              <igx-icon igxListThumbnail class="value-check">check</igx-icon>
+              <span igxListLine>Stronger AI-assisted development story</span>
+            </igx-list-item>
+          </igx-list>
+        </igx-card-content>
+      </igx-card>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION 10 — SUMMARY (igx-list)
+     ═══════════════════════════════════════════════════════════════ -->
+<section class="scene scene--summary">
+  <div class="scene__inner">
+    <igx-chip class="scene__label reveal reveal--fade">In One View</igx-chip>
+    <h2 class="scene__title reveal reveal--up">
+      A connected AI workflow from<br/>idea to polished application
+    </h2>
+    <igx-list class="summary-list reveal reveal--up reveal--delay-1">
+      <igx-list-item class="summary-item">
+        <igx-avatar igxListThumbnail shape="circle" size="small" class="summary-item__bullet"></igx-avatar>
+        <span igxListLine>Supports the full development journey, not just isolated code generation</span>
+      </igx-list-item>
+      <igx-list-item class="summary-item">
+        <igx-avatar igxListThumbnail shape="circle" size="small" class="summary-item__bullet"></igx-avatar>
+        <span igxListLine>Helps teams create new apps, modernize existing ones, and enhance current projects</span>
+      </igx-list-item>
+      <igx-list-item class="summary-item">
+        <igx-avatar igxListThumbnail shape="circle" size="small" class="summary-item__bullet"></igx-avatar>
+        <span igxListLine>Combines implementation, guidance, and refinement in one continuous workflow</span>
+      </igx-list-item>
+      <igx-list-item class="summary-item">
+        <igx-avatar igxListThumbnail shape="circle" size="small" class="summary-item__bullet"></igx-avatar>
+        <span igxListLine>Reduces context switching between setup, coding, documentation, and styling</span>
+      </igx-list-item>
+      <igx-list-item class="summary-item">
+        <igx-avatar igxListThumbnail shape="circle" size="small" class="summary-item__bullet"></igx-avatar>
+        <span igxListLine>Makes AI more practical, more structured, and more relevant to real application work</span>
+      </igx-list-item>
+      <igx-list-item class="summary-item">
+        <igx-avatar igxListThumbnail shape="circle" size="small" class="summary-item__bullet"></igx-avatar>
+        <span igxListLine>Connects project setup, component work, migration, documentation, and theming in one experience</span>
+      </igx-list-item>
+    </igx-list>
+    <p class="summary-closing reveal reveal--fade reveal--delay-2">
+      From project start to polished result — Ignite UI MCP keeps the workflow connected.
+    </p>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════
+     SECTION 11 — THANK YOU
+     ═══════════════════════════════════════════════════════════════ -->
+<section class="scene scene--closing">
+  <div class="scene__inner">
+    <h2 class="closing__title reveal reveal--up">Thank You</h2>
+    <p class="closing__subtitle reveal reveal--fade reveal--delay-1">
+      Questions, discussion &amp; next steps
+    </p>
+    <div class="closing__divider reveal reveal--scale reveal--delay-2" aria-hidden="true"></div>
+    <igx-list class="closing__points reveal reveal--up reveal--delay-3">
+      <igx-list-item>
+        <igx-icon igxListThumbnail class="closing__icon">favorite</igx-icon>
+        <span igxListLine>Thank you for your time</span>
+      </igx-list-item>
+      <igx-list-item>
+        <igx-icon igxListThumbnail class="closing__icon">forum</igx-icon>
+        <span igxListLine>Happy to discuss scenarios, testing results, and product direction in more detail</span>
+      </igx-list-item>
+      <igx-list-item>
+        <igx-icon igxListThumbnail class="closing__icon">question_answer</igx-icon>
+        <span igxListLine>Questions and discussion</span>
+      </igx-list-item>
+    </igx-list>
+  </div>
+</section>

@@ -1,22 +1,50 @@
-/* You can add global styles to this file, and also import other style files */
-// Standard CSS normalize, comment out if not required or using a different module
 @use "minireset.css/minireset";
-
-/* See: https://www.infragistics.com/products/ignite-ui-angular/angular/components/themes/sass/index */
 @use "igniteui-angular/theming" as *;
 
-$primary: #09f !default;
-$secondary: #4db8ff !default;
-$surface: #fff !default;
+$primary: #2979FF;
+$secondary: #00E5FF;
+$surface: #0A0A14;
 
 $app-palette: palette($primary, $secondary, $surface);
 
-/* autoprefixer grid: on */
-
 @include core();
-@include typography($font-family: $material-typeface, $type-scale: $material-type-scale);
-@include theme($app-palette);
+@include typography($font-family: "Syne, sans-serif", $type-scale: $material-type-scale);
+@include theme($app-palette, $schema: $dark-material-schema);
+
+:root {
+  --pres-bg-deep: #050510;
+  --pres-bg: #0A0A14;
+  --pres-bg-elevated: #12121F;
+  --pres-bg-card: #16162A;
+  --pres-border: rgba(255, 255, 255, 0.06);
+  --pres-text: #E8E8F0;
+  --pres-text-muted: #8888A0;
+  --pres-text-dim: #555570;
+  --pres-accent: #2979FF;
+  --pres-accent-glow: rgba(41, 121, 255, 0.3);
+  --pres-cyan: #00E5FF;
+  --pres-cyan-glow: rgba(0, 229, 255, 0.25);
+  --pres-gradient: linear-gradient(135deg, #2979FF, #00E5FF);
+  --pres-font-display: 'Syne', sans-serif;
+  --pres-font-body: 'DM Sans', sans-serif;
+  --pres-font-mono: 'JetBrains Mono', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 html, body {
   height: 100%;
+  background: var(--pres-bg-deep);
+  color: var(--pres-text);
+  font-family: var(--pres-font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(41, 121, 255, 0.35);
+  color: #fff;
 }

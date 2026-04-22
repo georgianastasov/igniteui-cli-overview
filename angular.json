@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "presentation": {
+    "igniteui-mcp": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -21,7 +21,7 @@
         "build": {
           "builder": "@angular/build:application",
           "options": {
-            "outputPath": "dist/presentation",
+            "outputPath": "dist/igniteui-mcp",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": ["zone.js"],
@@ -46,7 +46,7 @@
                 },
                 {
                   "type": "anyComponentStyle",
-                  "maximumWarning": "8kB",
+                  "maximumWarning": "30kB",
                   "maximumError": "2mb"
                 }
               ],
@@ -70,10 +70,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "presentation:build:production"
+              "buildTarget": "igniteui-mcp:build:production"
             },
             "development": {
-              "buildTarget": "presentation:build:development"
+              "buildTarget": "igniteui-mcp:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -81,7 +81,7 @@
         "extract-i18n": {
           "builder": "@angular/build:extract-i18n",
           "options": {
-            "buildTarget": "presentation:build"
+            "buildTarget": "igniteui-mcp:build"
           }
         },
         "test": {
